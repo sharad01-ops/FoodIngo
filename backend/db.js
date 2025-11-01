@@ -2,7 +2,7 @@
 const mongoose = require('mongoose');
 
 // MongoDB connection URI
-const mongoURI = 'mongodb+srv://sharadjha01:sj272004@cluster0.msybn.mongodb.net/FoodIngo?retryWrites=true&w=majority&appName=Cluster0';
+const mongoURI = 'mongodb+srv://yourmongo-atlaslink/FoodIngo?retryWrites=true&w=majority&appName=Cluster0';
 
 const mongoDB = async () => {
     try {
